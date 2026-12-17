@@ -134,8 +134,8 @@ a, button { -webkit-tap-highlight-color: transparent; }
 .s2 { --bg-in: var(--paper); --bg: var(--pale); --bg-out: var(--pale); }
 .s3 { --bg-in: var(--paper); --bg: var(--paper); --bg-out: var(--paper); }
 .s4 { --bg-in: var(--paper); --bg: var(--blush-wash); --bg-out: var(--blush-wash); }
-.s5 { --bg-in: var(--paper); --bg: var(--paper); --bg-out: var(--paper); }
-.s6 { --bg-in: var(--paper); --bg: var(--ivory); --bg-out: var(--paper); }
+.s5 { --bg-in: var(--paper); --bg: var(--paper); --bg-out: var(--powder-soft); }
+.s6 { --bg-in: var(--powder-soft); --bg: var(--ivory); --bg-out: var(--paper); }
 
 /* 01 — The Quiet Ending: archival, offset, hairline-ruled */
 .s1 .ch-head { padding-bottom: 1.3rem; border-bottom: 1px solid var(--line); }
