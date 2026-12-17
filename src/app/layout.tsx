@@ -24,23 +24,16 @@ const body = localFont({
   variable: "--body",
   display: "swap",
 });
-const courierPrime = localFont({
-  src: "../../public/fonts/courier-prime-regular.ttf",
-  variable: "--courier-prime",
-  weight: "400",
-  display: "swap",
-});
-
 export const metadata: Metadata = {
   title: "A Quiet Kind of Beginning",
-  description: "Sebuah surat dalam bentuk digital.",
+  description: "Sebuah surat buat mba din, tapi ini dalam bentuk yang agak modern hihihi",
   robots: { index: false, follow: false },
 };
 export const viewport: Viewport = { themeColor: "#DCEAF2", width: "device-width", initialScale: 1 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="id" className={`${display.variable} ${body.variable} ${courierPrime.variable}`}>
+    <html lang="id" className={`${display.variable} ${body.variable}`}>
       <body>
         <noscript>
           <style>{`[data-reveal]{opacity:1!important;transform:none!important}`}</style>

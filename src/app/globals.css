@@ -24,7 +24,6 @@
   --ease: cubic-bezier(0.22, 1, 0.36, 1);
   --f-display: var(--display), "Cormorant Garamond", Georgia, serif;
   --f-body: var(--body), "DM Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
-  --f-mono: var(--courier-prime), "Courier New", monospace;
   --blend: clamp(8rem, 18vw, 14rem);
   --measure: 60ch;
   --gutter: 1.5rem;
@@ -81,7 +80,6 @@ a, button { -webkit-tap-highlight-color: transparent; }
 }
 .cover-reference {
   flex: 1 1 36rem; min-width: 0; text-align: right; overflow-wrap: anywhere;
-  font-family: var(--f-mono); font-size: 0.62rem; font-weight: 400; letter-spacing: 0.025em; line-height: 1.55;
 }
 .cover-main { align-self: end; padding-bottom: clamp(2rem, 7vh, 4.5rem); margin-left: clamp(0rem, 7vw, 7rem); }
 .cover h1 {

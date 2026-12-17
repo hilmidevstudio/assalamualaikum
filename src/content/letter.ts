@@ -55,7 +55,7 @@ dan masih banyak yang kuperhatikan, tapi takutku jatuhnya cuma tebakanku sendiri
 
 aku 'jatuh suka' sama kamu mba din.
 
-lalu, kalau ditanya kenapa, apa yang membuatku sampai jatuh suka sama mba?
+nah, kalau ditanya kenapa, apa yang membuatku sampai jatuh suka sama mba?
 
 jujur mba, aku sendiri agak kesulitan jawabnya. karena ada banyak hal kecil nan sederhana, yang kalau dijadikan satu, mungkin itulah yang membentuk sesuatu yang kurasakan sekarang ini.
 
