@@ -7,8 +7,11 @@ export default function Closing() {
       <Reveal className="colophon-art" duration={1.6} y={10}>
         <Botanical kind="eucalyptus" />
       </Reveal>
-      <p className="colophon-title">A Quiet Kind of Beginning</p>
-      <p className="colophon-note">Edisi tunggal · halaman statis, tanpa pelacak dan tanpa cookie</p>
+      <p className="colophon-title">Concordia parvae res crescunt.</p>
+      <p className="colophon-note">
+        Dalam keselarasan, hal-hal kecil pun bertumbuh.
+        <br />— Desiderius Erasmus (Adagia)
+      </p>
     </footer>
   );
 }

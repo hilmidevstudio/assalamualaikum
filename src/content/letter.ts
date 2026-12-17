@@ -53,7 +53,7 @@ ada satu momen, di mana aku sangat merasa senang. ketika mba disuruh belajar per
 dan masih banyak yang kuperhatikan, tapi takutku jatuhnya cuma tebakanku sendiri, sesuatu yang kurangkai sendiri.`,
 `lalu, makin kusadari, kini ada sesuatu yang lebih dari sekedar menaruh perhatian. kalo pake diksi mas tulus,
 
-aku 'jatuh suka' ke kamu mba din.
+aku 'jatuh suka' sama kamu mba din.
 
 lalu, kalau ditanya kenapa, apa yang membuatku sampai jatuh suka sama mba?
 

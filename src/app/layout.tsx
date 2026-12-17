@@ -24,6 +24,12 @@ const body = localFont({
   variable: "--body",
   display: "swap",
 });
+const courierPrime = localFont({
+  src: "../../public/fonts/courier-prime-regular.ttf",
+  variable: "--courier-prime",
+  weight: "400",
+  display: "swap",
+});
 
 export const metadata: Metadata = {
   title: "A Quiet Kind of Beginning",
@@ -34,7 +40,7 @@ export const viewport: Viewport = { themeColor: "#DCEAF2", width: "device-width"
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="id" className={`${display.variable} ${body.variable}`}>
+    <html lang="id" className={`${display.variable} ${body.variable} ${courierPrime.variable}`}>
       <body>
         <noscript>
           <style>{`[data-reveal]{opacity:1!important;transform:none!important}`}</style>

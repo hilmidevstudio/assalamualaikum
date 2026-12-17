@@ -3,7 +3,7 @@ import Botanical from "./Botanical";
 import Reveal from "./Reveal";
 import type { SectionMeta } from "@/content/sections";
 
-const PIVOT = "aku 'jatuh suka' ke kamu mba din.";
+const PIVOT = "aku 'jatuh suka' sama kamu mba din.";
 const FAREWELL = "take care, mba.";
 
 export default function EditorialSection({
